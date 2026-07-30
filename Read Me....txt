@@ -1,0 +1,11 @@
+BookMark link internet:
+	Add your link for save 
+	Open that 
+	Search on YouTube V/M , Bing , Google with Your words
+{1.5}
+*FOR RUN NEED VSCODE / SPYDER / CMD with PY*
+.
+.
+.
+.
+Aria
